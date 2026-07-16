@@ -39,7 +39,6 @@ Create a `.env` file inside the `sd-backend/fastapi-backend/` directory:
 ```env
 VAPI_API_KEY=your_vapi_public_key
 VAPI_ASSISTANT_ID=your_vapi_assistant_id
-GEMINI_API_KEY=your_gemini_api_key
 GROQ_API_KEY=your_groq_api_key
 ```
 
