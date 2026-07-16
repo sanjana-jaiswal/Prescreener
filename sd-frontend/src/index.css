@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text min-h-screen antialiased;
+  }
+  
+  /* Override Chrome/Safari autofill background and text color */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover, 
+  input:-webkit-autofill:focus, 
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #1A1310 inset !important;
+    -webkit-text-fill-color: #F5EDE4 !important;
+    caret-color: #F5EDE4;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
